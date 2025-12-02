@@ -1,0 +1,16 @@
+# 基础依赖
+kivy>=2.1.0
+
+# KivyMD - Material Design组件库
+kivymd>=0.104.2
+
+# Android特定依赖
+plyer>=2.1.0
+android>=27
+
+# 数据存储相关
+requests>=2.27.1
+pyjnius>=1.4.2
+
+# 打包工具
+buildozer>=1.4.0
